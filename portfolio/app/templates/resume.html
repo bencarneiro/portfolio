@@ -47,12 +47,14 @@ body, html {
 /* fourth image (Contact) */
 .bgimg-4 {
   background-image: url("/static/costperpmt.jpg");
+  background-position: bottom center;
   min-height: 100%;
 }
 
 /* fifth image (Contact) */
 .bgimg-5 {
-  background-image: url("/static/phoenixx.jpg");
+  background-image: url("/static/brownsville.jpg");
+  background-position: bottom;
   min-height: 100%;
 }
 
@@ -493,6 +495,39 @@ body {
   </div>
 
 
+<!-- fifth Parallax Image with Portfolio Text -->
+<div class="bgimg-5 w3-display-container w3-opacity-min" onclick="window.location.href='https://buybrownsville.homes'">
+    <div class="w3-display-middle" style="white-space:nowrap;">
+        <!-- <span class="w3-center w3-padding-large w3-black w3-xlarge w3-wide w3-animate-opacity">buybrownsville.homes</span> -->
+      </div>
+</div>
+
+
+<!-- Container (Portfolio Section) -->
+<div class="w3-content w3-container w3-padding-64" id="portfolio" style="background-color: white;">
+    <h3 class="w3-center w3-xxlarge w3-hide-medium w3-hide-large"><a href="https://buybrownsville.homes" target="_blank">buybrownsville.homes</a></h3>
+    <h3 class="w3-center w3-jumbo w3-hide-small"><a href="https://buybrownsville.homes" target="_blank">buybrownsville.homes</a></h3>
+    <h4 class="w3-center w3-padding-16"><em>Brownsville Homes &amp; Commercial Real Estate</em></h4><br>
+
+    <!-- Responsive Grid. Three columns on tablets, laptops and desktops. Will stack on mobile devices/small screens (100% width) -->
+    <div class="w3-row-padding w3-center">
+      <div class="w3-col m4">
+        <img src="/static/residential.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Residential Homes For Sale">
+      </div>
+
+      <div class="w3-col m4">
+        <img src="/static/commercial.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Commercial Real Estate">
+      </div>
+
+      <div class="w3-col m4">
+        <img src="/static/listing.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity" alt="Property Listing Details">
+      </div>
+    </div>
+
+    <div style="padding:50px"></div>
+</div>
+
+
 
 <!-- Modal for full size images on click-->
 <div id="modal01" class="w3-modal w3-black" onclick="this.style.display='none'">
@@ -512,6 +547,7 @@ body {
     <h3 class="w3-center w3-xlarge"><a href="https://roadway.report">roadway.report</a></h3>
     <h3 class="w3-center w3-xlarge"><a href="https://censusmaps.org">censusmaps.org</a></h3>
     <h3 class="w3-center w3-xlarge"><a href="https://transit.observer">transit.observer</a></h3>
+    <h3 class="w3-center w3-xlarge"><a href="https://buybrownsville.homes">buybrownsville.homes</a></h3>
     <!-- <h3 class="w3-center w3-xlarge"><a href="https://draft.support">draft.support</a></h3> -->
     <!-- <h3 class="w3-center w3-xlarge"><a href="https://hippie.city">hippie.city</a></h3> -->
     <h3 class="w3-center w3-xlarge"><a href="https://linkedin.com/in/bencarneiro">LinkedIn</a></h3>
