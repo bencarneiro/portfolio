@@ -24,7 +24,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = "django-insecure-wc5!zhll^9tjs8icx#^tsaf@#6c@j!o4z78lgx=hw+8y$_p-y6"
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
 ALLOWED_HOSTS = ["127.0.0.1", "45.79.46.81", "bencarneiro.com", "www.bencarneiro.com"]
 
@@ -124,7 +124,8 @@ STATIC_URL = "static/"
 STATICFILES_DIRS = [
     BASE_DIR / "static",
     "/home/tonydeals/app/portfolio/portfolio/app/templates/static/",
-    "/root/app/portfolio/portfolio/app/templates/static/"
+    "/root/app/portfolio/portfolio/app/templates/static/",
+    "/Users/root1/apps/portfolio/portfolio/app/templates/static"
 ]
 
 STATIC_ROOT = "/var/www/static"
