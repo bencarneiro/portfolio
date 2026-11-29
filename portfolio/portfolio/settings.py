@@ -125,7 +125,9 @@ STATICFILES_DIRS = [
     BASE_DIR / "static",
     "/home/tonydeals/app/portfolio/portfolio/app/templates/static/",
     "/root/app/portfolio/portfolio/app/templates/static/",
-    "/Users/root1/apps/portfolio/portfolio/app/templates/static"
+    "/Users/root1/apps/portfolio/portfolio/app/templates/static",
+    "/root/portfolio/portfolio/app/templates/static/"
+
 ]
 
 STATIC_ROOT = "/var/www/static"
